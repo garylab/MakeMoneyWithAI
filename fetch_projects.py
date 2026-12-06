@@ -245,6 +245,18 @@ def convert_csv_to_readme():
         file.write("# Make Money With AI\n\n")
         file.write("**Make Money With AI** is a curated list of AI tools and projects that help you turn open-source into income.\n\n")
 
+        file.write("""<div align="center">
+
+[![GitHub stars](https://img.shields.io/github/stars/garylab/MakeMoneyWithAI?style=social)](https://github.com/garylab/MakeMoneyWithAI/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/garylab/MakeMoneyWithAI?style=social)](https://github.com/garylab/MakeMoneyWithAI/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/garylab/MakeMoneyWithAI)](https://github.com/garylab/MakeMoneyWithAI/issues)
+[![GitHub last commit](https://img.shields.io/github/last-commit/garylab/MakeMoneyWithAI)](https://github.com/garylab/MakeMoneyWithAI/commits)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+</div>
+
+""")
+
         file.write("| NO | Name | Stars | How to make money with this repository |\n")
         file.write("| --- | --- | --- | --- |\n")
         for index, repo_data in enumerate(repos_list, start=1):
@@ -257,6 +269,13 @@ def convert_csv_to_readme():
                 f"| {index} | {escape_cell(name)} | "
                 f"{escape_cell(f'⭐{stars}')} | {escape_cell(business_model)} |\n"
             )
+
+        file.write(
+            "\n## Star History\n\n"
+            "[![GitHub stars over time for Make Money With AI]"
+            "(https://api.star-history.com/chart?repos=garylab/MakeMoneyWithAI&type=date)]"
+            "(https://www.star-history.com/?repos=garylab/MakeMoneyWithAI&type=date)\n"
+        )
     
     print(f"Converted {len(repos_list)} repositories from CSV to README.md")
 

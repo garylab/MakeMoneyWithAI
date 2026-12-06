@@ -2,6 +2,16 @@
 
 **Make Money With AI** is a curated list of AI tools and projects that help you turn open-source into income.
 
+<div align="center">
+
+[![GitHub stars](https://img.shields.io/github/stars/garylab/MakeMoneyWithAI?style=social)](https://github.com/garylab/MakeMoneyWithAI/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/garylab/MakeMoneyWithAI?style=social)](https://github.com/garylab/MakeMoneyWithAI/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/garylab/MakeMoneyWithAI)](https://github.com/garylab/MakeMoneyWithAI/issues)
+[![GitHub last commit](https://img.shields.io/github/last-commit/garylab/MakeMoneyWithAI)](https://github.com/garylab/MakeMoneyWithAI/commits)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+</div>
+
 | NO | Name | Stars | How to make money with this repository |
 | --- | --- | --- | --- |
 | 1 | **[rea](https://github.com/morluto/rea)** | ⭐490.7k | Reverse engineer anything with agents, from app behavior down to native binaries. |
@@ -104,3 +114,7 @@
 | 98 | **[AstrBot](https://github.com/AstrBotDevs/AstrBot)** | ⭐48.0k | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨ |
 | 99 | **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** | ⭐47.9k | Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active |
 | 100 | **[iFixAi](https://github.com/ifixai-ai/iFixAi)** | ⭐47.6k | Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds. |
+
+## Star History
+
+[![GitHub stars over time for Make Money With AI](https://api.star-history.com/chart?repos=garylab/MakeMoneyWithAI&type=date)](https://www.star-history.com/?repos=garylab/MakeMoneyWithAI&type=date)
