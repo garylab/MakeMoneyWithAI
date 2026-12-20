@@ -21,3 +21,4 @@ anomalyco/opencode
 datawhalechina/hello-agents
 rohitg00/ai-engineering-from-scratch
 Ebony-Vinyl/dsh-our-free-model
+AceDataCloud/Nexior
