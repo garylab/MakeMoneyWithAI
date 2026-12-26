@@ -21,3 +21,6 @@ anomalyco/opencode
 datawhalechina/hello-agents
 rohitg00/ai-engineering-from-scratch
 Ebony-Vinyl/dsh-our-free-model
+openai/whisper
+paperclipai/paperclip
+farion1231/cc-switch
